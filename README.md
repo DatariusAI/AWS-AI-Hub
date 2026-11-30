@@ -4,7 +4,7 @@ A free, self-updating hub for professionals working on **Amazon Bedrock, SageMak
 Research and code lists refresh every day from arXiv and GitHub. Learning resources are hand-picked and free.
 
 <!-- STAMP:START -->
-_Last refreshed: 2026-11-29 04:29 UTC_
+_Last refreshed: 2026-11-30 04:32 UTC_
 <!-- STAMP:END -->
 
 ## Contents
@@ -51,12 +51,12 @@ Most-starred GitHub repositories updated in the last 12 months.
 <!-- CODE:START -->
 | Repository | What it is | Language | Stars | Last update |
 |---|---|---|---|---|
-| [awslabs/mcp](https://github.com/awslabs/mcp) | Open source MCP Servers for AWS | Python | 9,967 | 2026-11-27 |
-| [awslabs/llrt](https://github.com/awslabs/llrt) | LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime designed to address the growing demand for fast and efficient  | Rust | 8,856 | 2026-11-28 |
-| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents | TypeScript | 6,297 | 2026-11-29 |
+| [awslabs/mcp](https://github.com/awslabs/mcp) | Open source MCP Servers for AWS | Python | 9,972 | 2026-11-27 |
+| [awslabs/llrt](https://github.com/awslabs/llrt) | LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime designed to address the growing demand for fast and efficient  | Rust | 8,858 | 2026-11-29 |
+| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents | TypeScript | 6,317 | 2026-11-30 |
 | [awslabs/mountpoint-s3](https://github.com/awslabs/mountpoint-s3) | A simple, high-throughput file client for mounting an Amazon S3 bucket as a local file system. | Rust | 5,804 | 2026-11-27 |
-| [awslabs/gluonts](https://github.com/awslabs/gluonts) | Probabilistic time series modeling in Python | Python | 5,266 | 2026-10-13 |
-| [awslabs/deequ](https://github.com/awslabs/deequ) | Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data quality in large datasets. | Scala | 3,663 | 2026-10-20 |
+| [awslabs/gluonts](https://github.com/awslabs/gluonts) | Probabilistic time series modeling in Python | Python | 5,267 | 2026-10-13 |
+| [awslabs/deequ](https://github.com/awslabs/deequ) | Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data quality in large datasets. | Scala | 3,664 | 2026-10-20 |
 <!-- CODE:END -->
 
 ## 🌍 Community projects
@@ -66,11 +66,11 @@ Most-starred GitHub repositories updated in the last 12 months.
 | Repository | What it is | Language | Stars | Last update |
 |---|---|---|---|---|
 | [aws/amazon-sagemaker-examples](https://github.com/aws/amazon-sagemaker-examples) | Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy machine learning models using 🧠 Amazon SageMaker. | Jupyter Notebook | 11,027 | 2026-10-14 |
-| [awslabs/gluonts](https://github.com/awslabs/gluonts) | Probabilistic time series modeling in Python | Python | 5,266 | 2026-10-13 |
-| [awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples) | Amazon Bedrock Agentcore accelerates AI agents into production with the scale, reliability, and security, critical to real-world deployment. | Python | 3,560 | 2026-11-25 |
-| [aws/sagemaker-python-sdk](https://github.com/aws/sagemaker-python-sdk) | A library for training and deploying machine learning models on Amazon SageMaker | Python | 2,272 | 2026-11-25 |
+| [awslabs/gluonts](https://github.com/awslabs/gluonts) | Probabilistic time series modeling in Python | Python | 5,267 | 2026-10-13 |
+| [awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples) | Amazon Bedrock Agentcore accelerates AI agents into production with the scale, reliability, and security, critical to real-world deployment. | Python | 3,563 | 2026-11-25 |
+| [aws/sagemaker-python-sdk](https://github.com/aws/sagemaker-python-sdk) | A library for training and deploying machine learning models on Amazon SageMaker | Python | 2,272 | 2026-11-29 |
 | [aws-samples/amazon-bedrock-workshop](https://github.com/aws-samples/amazon-bedrock-workshop) | This is a workshop designed for Amazon Bedrock a foundational model service. | Jupyter Notebook | 2,224 | 2026-11-24 |
-| [aws-samples/custom-lens-wa-hub](https://github.com/aws-samples/custom-lens-wa-hub) | Provide JSON file template that demonstrate how to create customize Well-Architected reviews using Custom lenses. |  | 2,110 | 2026-11-05 |
+| [aws-samples/custom-lens-wa-hub](https://github.com/aws-samples/custom-lens-wa-hub) | Provide JSON file template that demonstrate how to create customize Well-Architected reviews using Custom lenses. |  | 2,111 | 2026-11-05 |
 <!-- COMM:END -->
 
 ## 📚 Free learning resources
